@@ -29,7 +29,7 @@ function Nav() {
   }, [lastScrollY]);
 
   const navItems = [
-    { label: "PORTFOLIO", path: "/" },
+    { label: "MAIN", path: "/" },
     { label: "ABOUT", path: "/about" },
     { label: "CONTACT", path: "/contact" },
   ];
