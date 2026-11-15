@@ -1,5 +1,13 @@
 @use './global' as *;
 
+#overview,
+#research,
+#fish-model,
+#environment,
+#light {
+  scroll-margin-top: 5rem;
+}
+
 .project-intro {
   display: flex;
   flex-direction: column;

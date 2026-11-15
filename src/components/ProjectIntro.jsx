@@ -4,7 +4,7 @@
 
 function ProjectIntro({ image, title, tools, cinematic=true }) {
   return (
-    <div className="project-intro centered-layout">
+    <div id="top" className="project-intro centered-layout">
         
       <div className={`intro-image-wrapper ${cinematic ? "cinematic" : ""}`}>
         <img src={image} alt={title} />

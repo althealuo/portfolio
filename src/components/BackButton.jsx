@@ -1,13 +1,16 @@
 // src/components/BackButton.jsx
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
+import { useNavigate } from "react-router-dom";
 
 function BackButton({ onClick }) {
+  const navigate = useNavigate();
+
   const handleClick = () => {
     if (onClick) {
       onClick();
     } else {
-      window.history.back(); // fallback to browser back
+      navigate("/");
     }
   };
 

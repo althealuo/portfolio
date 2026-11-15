@@ -42,7 +42,7 @@ function Landing() {
   // }, []);
 
   return (
-    <section className="section landing">
+    <section className="section landing" id="top">
       <div className="landing-container">
 
         <div className="landing-bg">

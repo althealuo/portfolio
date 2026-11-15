@@ -6,6 +6,14 @@ import TextBlock from "../components/TextBlock";
 import Divider from "../components/Divider";
 import ProjectBasePage from "../components/ProjectBasePage";    
 import ModelViewer from '../components/ModelViewer'
+import SideNav from "../components/SideNav";
+
+const avrNavItems = [
+    { label: "research", href: "#research" },
+    { label: "fish", href: "#fish-model" },
+    { label: "env", href: "#environment" },
+    { label: "light", href: "#light" },
+];
 
 const gyroImages = [
     // "/img/gyro/detail1.jpg",
@@ -25,9 +33,10 @@ function AvrPage() {
             title="Affect Driven Adaptive VR"
             tools="Unity, Blender, Substance Painter, Zbrush"
         >
+            <SideNav items={avrNavItems} compact arrowHref="#overview" arrowLabel="Go to overview" />
 
             {/* <GalleryColumn images={["/img/avr/core-process.png"]} /> */}
-            <GalleryTextPair video="/img/avr/flocking.mp4">
+            <GalleryTextPair id="overview" video="/img/avr/flocking.mp4">
                 <TextBlock label="Overview" title="Can we visualize our emotions and experience them in VR?">
                     <p>
                         And can this experience empower users' emotional well-being?
@@ -55,7 +64,7 @@ function AvrPage() {
             </GalleryTextPair>
             <Divider />
 
-            <div className="text-block-grid">
+            <div id="research" className="text-block-grid">
                 <TextBlock label="What to visualize?" title="0.1 - Physiological Data" />
                 <p>What is emotion? I started with the discrete definition of basic emotions, and I used deep learning and EEG to
                     classify it, see <a
@@ -118,7 +127,7 @@ function AvrPage() {
 
             <Divider />
             {/* <ModelViewer modelPath="/img/avr/fish_model11_blue.glb" rotation={[0, -Math.PI / 2, 0]} /> */}
-            <GalleryTextPair image="/img/avr/fish-model.png" reverse>
+            <GalleryTextPair id="fish-model" image="/img/avr/fish-model.png" reverse>
                 <TextBlock label="the fish" title="1.1 - Blender Modeling">
                     <p>
                         I first looked up fish references and modeled it in Blender as my base model. 
@@ -195,7 +204,7 @@ function AvrPage() {
             <GalleryColumn images={["/img/avr/flock2.PNG", "/img/avr/flock1.PNG"]} />
             <Divider/>
 
-            <GalleryTextPair image="/img/avr/moodbroad.png" reverse={true}>
+            <GalleryTextPair id="environment" image="/img/avr/moodbroad.png" reverse={true}>
                 <TextBlock label="Fantasy Environment Building" title="3.1 - Moodbroad">
                     <p>
                         I set the theme to be an underwater fantasy scene, with overgrown post-apocalyptic ruins.
@@ -252,7 +261,7 @@ function AvrPage() {
             </GalleryTextPair>
 
             <Divider />
-            <div className="text-block-grid">
+            <div id="light" className="text-block-grid">
                 <TextBlock label="Lighting" title="4 - Lighting" />
                 <p> More to come..
                 </p>

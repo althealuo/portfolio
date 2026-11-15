@@ -2,6 +2,7 @@
 import ModelViewer from './ModelViewer'
 
 function GalleryTextPair({
+  id,
   image,
   video,
   model,
@@ -28,7 +29,7 @@ function GalleryTextPair({
   }
 
   return (
-    <div className={`gallery-text-pair ${reverse ? 'reverse' : ''}`}>
+    <div id={id} className={`gallery-text-pair ${reverse ? 'reverse' : ''}`}>
       <div className="gallery-text-pair-visual">
         {model ? (
           <ModelViewer modelPath={model} rotation={rotation} />

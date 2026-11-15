@@ -58,3 +58,19 @@
     }
   }
 }
+
+.side-nav--compact ul li a {
+  padding-block: 20px;
+}
+
+@media (max-width: 768px) {
+  .side-nav {
+    right: 0;
+  }
+}
+
+@media (max-height: 700px) {
+  .side-nav--compact ul li a {
+    padding-block: 12px;
+  }
+}
