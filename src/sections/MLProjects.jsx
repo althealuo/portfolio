@@ -24,7 +24,7 @@ function MLProjects() {
     //   subtitle: ``,
     // },
     {
-      title: "Does the Big Five Personality Traits Converge with Language Models?",
+      title: "Can We Observe the Big Five Personality Traits Emerging in Language Models?",
       image: "/img/ML/glove_heatmap.png",
       imageAlt: "Heatmap comparing Big Five personality items",
       status: "Project",
