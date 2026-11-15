@@ -20,6 +20,46 @@ button {
     }
 }
 
+.back-button {
+    position: fixed;
+    top: 50%;
+    left: 24px;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid $color-highlight;
+    border-radius: 50%;
+    background-color: transparent;
+    color: $color-highlight;
+    font-size: 14px;
+    transform: translateY(-50%);
+
+    &:hover {
+        background-color: $color-highlight;
+        color: white;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $color-highlight;
+        outline-offset: 2px;
+    }
+
+    .back-button-icon {
+        transform: rotate(-90deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .back-button {
+        display: none;
+    }
+}
+
 label {
     color: $color-highlight;
     font-size: 0.9rem;

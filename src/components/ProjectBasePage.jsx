@@ -14,9 +14,9 @@ function ProjectBasePage({ title, image, tools, cinematic=true, children }) {
   return (
     <>
         <Nav />
+        <BackButton />
         <ProjectIntro image={image} title={title} tools={tools} cinematic={cinematic} />
         {children}
-        <BackButton />
         <Divider />
         <Footer />
     </>

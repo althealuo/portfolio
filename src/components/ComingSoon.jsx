@@ -6,10 +6,9 @@ function ComingSoon() {
   return (
     <div className="coming-soon">
       <Nav />
+      <BackButton />
       <h1>Coming Soon</h1>
       <p>This page is under construction.</p>
-
-      <BackButton />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 // src/components/BackButton.jsx
-// import "../styles/coming-soon.scss";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
 
 function BackButton({ onClick }) {
   const handleClick = () => {
@@ -11,11 +12,9 @@ function BackButton({ onClick }) {
   };
 
   return (
-    <div className="button-container">
-        <button onClick={handleClick}>
-        BACK
-        </button>
-    </div>
+    <button type="button" className="back-button" onClick={handleClick} aria-label="Go back" title="Go back">
+      <FontAwesomeIcon icon={faArrowUp} className="back-button-icon" />
+    </button>
   );
 }
 
